@@ -1,36 +1,44 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🎨 Minimalist Portfolio - React + TypeScript
 
-# Minimalist Dev Portfolio v3
+Personal portfolio developed as the final project for **Challenge 04** at DNC School, using React, TypeScript, and Hooks to create a modern and responsive experience.
 
-Template selected: **Template 02** (Figma challenge).
+## 🚀 Tech Stack
 
-This repository is a Vite + React + TypeScript portfolio template implemented for the Desafio-03 (React Hooks). The project demonstrates components, hooks (`useState`, `useEffect`) and a responsive layout matching the Figma design.
+- **React** - JavaScript library for building user interfaces
+- **TypeScript** - JavaScript superset for static typing
+- **React Hooks** - useState, useEffect, and custom hooks
+- **CSS3** - Responsive and modern styling
+- **Vite** - Fast and optimized build tool
 
-## Run Locally
+## ✨ Features
 
-Prerequisites: Node.js
+- ✅ Minimalist and responsive design
+- ✅ Sections: About, Projects, Skills, and Contact
+- ✅ Reusable component architecture
+- ✅ State management with hooks
+- ✅ Fully typed with TypeScript
+- ✅ Optimized performance
 
-1. Install dependencies:
+## 📦 How to Run
 
 ```bash
+# Clone the repository
+git clone https://github.com/Vinnizius1/RID222544_Desafio04-dnc-react-ts-portfolio.git
+
+# Navigate to project folder
+cd RID222544_Desafio04-dnc-react-ts-portfolio
+
+# Install dependencies
 npm install
+
+# Run the project
+npm start
 ```
 
-2. Start dev server:
+## 👨‍💻 Student Identification
 
-```bash
-npm run dev
-```
+- **Student:** Vinicius Matos de Mendonça
+- **ID:** RID222544
+- **Challenge:** 04 - Desenvolvendo um Portfolio com React, TypeScript e Tailwind CSS
 
-3. Build for production:
-
-```bash
-npm run build
-```
-
-Notes:
-
-- The AI chat feature was intentionally removed for this challenge — no API keys are required.
-- Fill `constants.ts` with your personal data (projects, skills, contact) to customize the portfolio.
+---
