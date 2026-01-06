@@ -1,12 +1,10 @@
 import React from "react";
 import { useActiveSection } from "./hooks/useActiveSection";
-import {
-  Hero,
-  ProjectGrid,
-  TimelineSection,
-  Footer,
-} from "./components/PortfolioSections";
-import Navbar from "./components/Navbar";
+import { Hero } from "./components/sections/Hero";
+import { ProjectGrid } from "./components/sections/ProjectGrid";
+import { TimelineSection } from "./components/sections/TimelineSection";
+import Navbar from "./components/layout/Navbar";
+import Footer from "./components/layout/Footer";
 
 const App: React.FC = () => {
   const sections = ["home", "projects", "about"];
