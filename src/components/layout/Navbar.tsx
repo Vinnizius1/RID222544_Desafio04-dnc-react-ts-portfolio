@@ -1,11 +1,6 @@
 import React from "react";
-import { SOCIAL_LINKS } from "../../data/socialLinks";
 
-interface NavbarProps {
-  active: string;
-}
-
-const Navbar: React.FC<NavbarProps> = ({ active }) => {
+const Navbar: React.FC = () => {
   return (
     <nav className="fixed top-0 w-full z-50 bg-[#0c0d12] py-4 md:py-6 border-b border-white/5 backdrop-blur-md">
       <div className="max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between relative">

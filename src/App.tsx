@@ -8,11 +8,11 @@ import Footer from "./components/layout/Footer";
 
 const App: React.FC = () => {
   const sections = ["home", "projects", "about"];
-  const active = useActiveSection(sections);
+  useActiveSection(sections);
 
   return (
     <div className="bg-[#0F1624] text-white selection:bg-purple-500/30 font-inter antialiased min-h-screen">
-      <Navbar active={active} />
+      <Navbar />
 
       <main>
         <Hero />
