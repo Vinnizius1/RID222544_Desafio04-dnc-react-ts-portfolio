@@ -2,6 +2,11 @@
 
 Personal portfolio developed as the final project for **Challenge 04** at DNC School, using React, TypeScript, and Hooks to create a modern and responsive experience.
 
+## 🚀 Live Demo & Figma
+
+- **Live Site (Netlify):** [**Link para o site live**](https://desafio04-dnc-rid222544.netlify.app/)
+- **Figma Design:** [Link para o arquivo Figma original](https://www.figma.com/design/W3wnAljtKRec7WCG5sYMco/Desafio-03--Desenvolva-um-portf%C3%B3lio-com-React-hooks--Copy-?node-id=1-190&p=f&t=YVjZi6Z1262bndPz-0)
+
 ## 🚀 Tech Stack
 
 - **React** - JavaScript library for building user interfaces
